@@ -40,7 +40,7 @@ client = MQTTClient("publisher", BROKER_IP)
 client.connect()
 print("Connected to MQTT Broker")
 
-# Publish temperature readings to the MQTT topic "temperature/pico" every second
+# Publish temperature readings to the MQTT topic "temp/pico" every second
 while True:
     temperature = read_temperature()
 
@@ -66,7 +66,7 @@ while True:
     message.timestamp = timestamp
 
     # Publish message
-    client.publish(b"temperature/pico", message.encode())
+    client.publish(b"temp/pico", message.encode())
 
     print("Temperature: {}°C | Time: {}".format(
         message.temperature,

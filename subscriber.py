@@ -131,9 +131,9 @@ print("Connected to WiFi. IP Address:", wlan.ifconfig()[0])
 client = MQTTClient("subscriber", BROKER_IP)
 client.set_callback(received_message)
 client.connect()
-client.subscribe(b"temperature/pico")
+client.subscribe(b"temp/pico")
 
-print("Subscribed to topic: temperature/pico")
+print("Subscribed to topic: temp/pico")
 
 # Main loop
 while True:
