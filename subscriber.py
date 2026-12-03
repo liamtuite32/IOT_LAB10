@@ -20,9 +20,9 @@ lcd.clear()
 lcd.print("Waiting for data")
 
 # WiFi and MQTT Configuration
-WIFI_NAME = "LIAM"
-WIFI_PASSWORD = "IOT_LAB6967"
-BROKER_IP = "10.185.93.191"
+WIFI_NAME = "WIFI"
+WIFI_PASSWORD = "PASSWORD"
+BROKER_IP = "IP_ADDRESS"
 
 led = machine.Pin(15, machine.Pin.OUT)
 led.value(0)
